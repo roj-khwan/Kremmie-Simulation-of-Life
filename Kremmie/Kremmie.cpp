@@ -1,0 +1,12 @@
+﻿// Kremmie.cpp : Defines the entry point for the application.
+//
+
+#include "Kremmie.h"
+
+using namespace std;
+
+int main()
+{
+	cout << "Hello CMake." << endl;
+	return 0;
+}
